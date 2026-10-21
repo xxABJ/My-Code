@@ -1,4 +1,7 @@
 ###
+# ABJ's Prime Generator State Machine <3
+###
+
 
 # Addition 1: one of initial conditions; check through PD if any pair of numbers == ien, by started at round_down(ien/2)
 # Addition 2: divisible by 3 check (not patch) -> in the correct place  MAYBE NOT REQUIRED DUE TO ADDITION 1

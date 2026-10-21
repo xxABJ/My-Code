@@ -63,7 +63,7 @@ class Settings:
 
 
     COLOURS = {
-        'screen_background': (50, 45, 104),
+        'screen_background': (100, 45, 104),
         'cell_green': (95, 129, 63),
         'grid_border': (79, 89, 31),
         'snake_green': (66, 102, 12),

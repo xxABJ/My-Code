@@ -1,0 +1,1 @@
+A proof to 0^0 = 1 which includes dividing by 0, a new number line (ind value, indsum) and by using a discrete combinatorial dynamical model over rational arithmetic, analyzed via invariants and recursive correction laws.

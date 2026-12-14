@@ -1,0 +1,12 @@
+mode: predictions_disabled
+completed_ien_values: 49999
+multi_action_sequences: 990
+prediction_hits: 0
+pair_uses_backfill_prime: 14182
+maximum_actions: 35
+maximum_actions_ien: 70664
+maximum_candidates_tested: 204
+maximum_density_gap: 26690
+maximum_density_gap_ien: 73738
+last_density_gap: 21608
+blocked_ien: None

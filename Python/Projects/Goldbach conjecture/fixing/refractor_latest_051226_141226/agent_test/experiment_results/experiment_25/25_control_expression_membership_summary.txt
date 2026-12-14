@@ -1,0 +1,9 @@
+EXPERIMENT 25: CONTROL EXPRESSION MEMBERSHIP
+limit: 250000
+causal_uses: 102
+control_output_members: 10
+foreign_predictions: 92
+member_outcomes: {'DOMINANT': 8, 'EQUIVALENT': 2, 'CONTROL_DOMINANT': 0, 'TRADEOFF': 0}
+foreign_outcomes: {'DOMINANT': 5, 'EQUIVALENT': 87, 'CONTROL_DOMINANT': 0, 'TRADEOFF': 0}
+member_action_advantage: 39
+foreign_action_advantage: 78

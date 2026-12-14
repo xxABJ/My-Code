@@ -1,0 +1,8 @@
+EXPERIMENT 34: PROJECTION RESIDUES
+limit: 250000
+rows: 9846
+exact_successes: 316
+failures: 9530
+success_min_admissible_count: 9
+failure_max_admissible_count: 11
+fully_admissible_failures: 391

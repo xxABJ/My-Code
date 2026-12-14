@@ -1,0 +1,10 @@
+EXPERIMENT 37: FALLBACK TERMINATION CLAIM
+limit: 250000
+fallback_states_checked: 1641
+counterexamples: 0
+claim_holds_through_limit: True
+maximum_scan_actions: 474
+maximum_scan_actions_ien: 160304
+maximum_candidates_tested: 474
+maximum_candidates_tested_ien: 160304
+blocked_ien: None

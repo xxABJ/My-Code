@@ -1,0 +1,9 @@
+EXPERIMENT 07: REPAIR CONDITIONS
+cases: 404
+successes: 9
+failures: 395
+successful_ien_values: [8, 12, 18, 24, 48, 96, 224, 384, 768]
+successful_v2_values: [1, 2, 3, 4, 5, 7, 8]
+failure_v2_values: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+successful_expression_sides: {'state-equation': 1, 'np1-side': 8}
+successful_rows: [{'ien': 8, 'v2': 3, 'odd': 2, 'operation': 'ien_minus_largest_pd', 'missing-np1': 1, 'missing-np2': 1}, {'ien': 12, 'v2': 2, 'odd': 3, 'operation': 'np1, np2_plus_2, f_minus_odd, ien_minus_largest_pd, ien_minus_np2', 'missing-np1': 0, 'missing-np2': 2}, {'ien': 18, 'v2': 1, 'odd': 9, 'operation': 'np2, ien_minus_np1', 'missing-np1': 8, 'missing-np2': 0}, {'ien': 24, 'v2': 3, 'odd': 3, 'operation': 'np1, f_minus_odd, ien_minus_np2', 'missing-np1': 0, 'missing-np2': 14}, {'ien': 48, 'v2': 4, 'odd': 3, 'operation': 'np1, f_minus_odd, ien_minus_np2', 'missing-np1': 0, 'missing-np2': 38}, {'ien': 96, 'v2': 5, 'odd': 3, 'operation': 'np1_minus_2', 'missing-np1': -2, 'missing-np2': 84}, {'ien': 224, 'v2': 5, 'odd': 7, 'operation': 'np1, f_minus_odd, ien_minus_np2', 'missing-np1': 0, 'missing-np2': 198}, {'ien': 384, 'v2': 7, 'odd': 3, 'operation': 'np1, f_minus_odd, ien_minus_np2', 'missing-np1': 0, 'missing-np2': 374}, {'ien': 768, 'v2': 8, 'odd': 3, 'operation': 'np1_minus_2', 'missing-np1': -2, 'missing-np2': 756}]

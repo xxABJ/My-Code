@@ -1,0 +1,8 @@
+EXPERIMENT 19: FUTURE-PAIR CAPACITY
+limit: 250000
+competing_states: 102
+prediction_capacity_wins: 1
+prediction_wins_with_later_benefit: 0
+prediction_wins_with_later_harm: 1
+capacity_rule_avoids_ien_7210: True
+ien_7210_selected_rule: CONTROL

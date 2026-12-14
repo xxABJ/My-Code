@@ -1,0 +1,13 @@
+EXPERIMENT 13: FRONTIER-ADVANCE BOUNDS
+limit: 100000
+blocked_ien: None
+completed_ien_values: 49999
+frontier_sequences: 990
+prediction_matches: 10
+maximum_actions: 35
+maximum_actions_ien: 70664
+maximum_candidates_tested: 204
+maximum_candidates_ien: 70664
+maximum_frontier_distance: 12798
+maximum_frontier_distance_ien: 73736
+checkpoint_max_actions: {1000: 7, 5000: 18, 10000: 21, 25000: 23, 50000: 33, 100000: 35}

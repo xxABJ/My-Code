@@ -1,0 +1,7 @@
+CHECKPOINT 5.2.1: PROJECTION ANALYSIS CLOSED
+Experiments: 32, 33, 34, 35
+Direct projection removals: 30
+Positive indirect event windows: 145
+Direct relation cases: 30
+Fully admissible residue failures: 391
+Gap-geometry result: no sufficient selector

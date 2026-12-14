@@ -1,0 +1,9 @@
+CHECKPOINT 5.1.1: FRONTIER PROJECTION BLOCK
+Experiments: 29, 30, 31
+Original projection successes: 104 / 1641
+Six-point unique IEN coverage: 284
+Projection selector actions: 373
+Actions saved: 425
+PD values avoided: 43
+Fallback entries removed: 87
+Remaining fallback entries: 1680

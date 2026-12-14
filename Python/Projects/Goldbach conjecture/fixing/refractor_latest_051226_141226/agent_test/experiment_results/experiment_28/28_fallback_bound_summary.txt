@@ -1,0 +1,11 @@
+EXPERIMENT 28: FALLBACK BOUNDS
+default_future_limit: 250000
+fallback_states: 1641
+max_dense_advance: 948
+max_dense_advance_ien: 160304
+max_ratio_to_ien: 0.37500000
+all_bounded_by_log2: False
+all_bounded_by_sqrt: False
+all_bounded_by_half_interval: True
+violations_log2: 41
+violations_sqrt: 69

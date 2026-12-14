@@ -1,0 +1,10 @@
+EXPERIMENT 10: SMALL-PARTNER FAMILIES
+missing_cases: 404
+partner_rows: 4361
+actual_missing_rows: 401
+actual_partner_counts: [(3, 122), (5, 113), (7, 75), (11, 40), (13, 24), (19, 14), (31, 5), (17, 5), (23, 3)]
+exact_expression_relations: 7
+exact_relation_counts: {'np1': 5, 'np1-2': 2}
+exact_partner_counts: [(5, 4), (7, 2), (13, 1)]
+exact_partner_relation_groups: [((5, 'np1'), 4), ((7, 'np1-2'), 2), ((13, 'np1'), 1)]
+exact_rows: [{'ien': 12, 'partner': 5, 'complement': 7, 'relation': 'np1', 'v2': 2, 'odd': 3}, {'ien': 24, 'partner': 5, 'complement': 19, 'relation': 'np1', 'v2': 3, 'odd': 3}, {'ien': 48, 'partner': 5, 'complement': 43, 'relation': 'np1', 'v2': 4, 'odd': 3}, {'ien': 96, 'partner': 7, 'complement': 89, 'relation': 'np1-2', 'v2': 5, 'odd': 3}, {'ien': 224, 'partner': 13, 'complement': 211, 'relation': 'np1', 'v2': 5, 'odd': 7}, {'ien': 384, 'partner': 5, 'complement': 379, 'relation': 'np1', 'v2': 7, 'odd': 3}, {'ien': 768, 'partner': 7, 'complement': 761, 'relation': 'np1-2', 'v2': 8, 'odd': 3}]

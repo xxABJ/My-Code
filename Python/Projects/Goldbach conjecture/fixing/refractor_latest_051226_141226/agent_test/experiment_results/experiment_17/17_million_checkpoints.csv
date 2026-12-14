@@ -1,0 +1,11 @@
+mode,ien_limit,completed_pairs,action_total,causal_prediction_uses,pd_values,blocked_ien
+prediction_action,100000,49999,55094,74,5186,0
+prediction_action,250000,124999,136659,102,11784,0
+prediction_action,500000,249999,271942,136,22104,0
+prediction_action,750000,374999,406812,155,31996,0
+prediction_action,1000000,499999,541621,178,41830,0
+control_no_action,100000,49999,55110,0,5156,0
+control_no_action,250000,124999,136944,0,12015,0
+control_no_action,500000,249999,272140,0,22228,0
+control_no_action,750000,374999,407288,0,32393,0
+control_no_action,1000000,499999,541951,0,42065,0

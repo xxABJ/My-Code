@@ -1,0 +1,10 @@
+EXPERIMENT 08: NP1 VERSUS NP1-2
+cases: 404
+correct_delta_0: 5
+correct_delta_2: 2
+neither_delta: 397
+selection_rule_correct: 7
+selection_rule_fraction: 0.0173
+false_delta_0_selections: 136
+false_delta_2_selections: 121
+delta_2_rows: [{'ien': 96, 'v2': 5, 'odd': 3, 'np1': 91, 'np1_mod_6': 1, 'np1_minus_2_mod_6': 5}, {'ien': 768, 'v2': 8, 'odd': 3, 'np1': 763, 'np1_mod_6': 1, 'np1_minus_2_mod_6': 5}]

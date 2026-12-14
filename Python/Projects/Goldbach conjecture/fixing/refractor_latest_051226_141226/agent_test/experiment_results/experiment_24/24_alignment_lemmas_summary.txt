@@ -1,0 +1,6 @@
+EXPERIMENT 24: ALIGNMENT LEMMAS
+limit: 250000
+causal_uses: 102
+aligned_uses: 10
+unaligned_uses: 92
+family_summary: {'np1': {'occurrences': 3, 'dominant': 2, 'equivalent': 1, 'control_dominant': 0, 'tradeoff': 0, 'action_advantage': 11}, 'np1_minus_2': {'occurrences': 4, 'dominant': 4, 'equivalent': 0, 'control_dominant': 0, 'tradeoff': 0, 'action_advantage': 12}, 'np2': {'occurrences': 0, 'dominant': 0, 'equivalent': 0, 'control_dominant': 0, 'tradeoff': 0, 'action_advantage': 0}, 'np2_minus_2': {'occurrences': 3, 'dominant': 2, 'equivalent': 1, 'control_dominant': 0, 'tradeoff': 0, 'action_advantage': 16}}

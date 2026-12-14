@@ -1,0 +1,9 @@
+EXPERIMENT 35: PROJECTION PRIME GAPS
+limit: 250000
+rows: 9846
+successes: 315
+failures: 9531
+success_q_symmetric: 17
+failure_q_symmetric: 862
+success_complement_symmetric: 14
+failure_complement_symmetric: 831

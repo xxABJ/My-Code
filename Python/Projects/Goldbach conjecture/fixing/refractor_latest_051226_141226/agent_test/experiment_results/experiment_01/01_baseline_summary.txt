@@ -1,0 +1,10 @@
+transitions: 499
+pairs_found: 95
+sum_failures: 0
+np1_not_in_pd: 426
+np2_not_in_pd: 357
+seven_repairs: 0
+divisor_repairs: 0
+mirror_repairs: 0
+two_repairs: 0
+first_unresolved: 8

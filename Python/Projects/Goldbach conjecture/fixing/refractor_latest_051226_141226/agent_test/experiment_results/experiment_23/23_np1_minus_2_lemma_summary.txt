@@ -1,0 +1,7 @@
+EXPERIMENT 23: NP1-MINUS-2 LEMMA
+limit: 250000
+np1_minus_2_causal_uses: 23
+control_aligned_occurrences: 4
+aligned_outcomes: {'DOMINANT': 4, 'EQUIVALENT': 0, 'CONTROL_DOMINANT': 0, 'TRADEOFF': 0}
+aligned_control_dominant: 0
+aligned_blocked: 0

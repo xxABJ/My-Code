@@ -1,0 +1,7 @@
+mode: front
+transitions: 499
+pairs_found: 499
+pd_values: 168
+pd_tail: [887, 907, 911, 919, 929, 937, 941, 947, 953, 967, 971, 977, 983, 991, 997]
+state_valid: True
+first_failure: None

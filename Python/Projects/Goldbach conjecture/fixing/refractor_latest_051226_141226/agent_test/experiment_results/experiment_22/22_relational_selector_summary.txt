@@ -1,0 +1,8 @@
+EXPERIMENT 22: RELATIONAL SELECTOR
+future_limit: 250000
+states: 102
+dominant_states: 13
+candidate_rules: 2429
+perfect_precision_rules: 283
+best_reliable_rule: RelationalRule(predicates='prediction_equals_np1_minus_2', true_positives=4, false_positives=0, precision=1.0, recall=0.3076923076923077, false_negative_count=9)
+best_balanced_rule: RelationalRule(predicates='prediction_equals_np1_minus_2', true_positives=4, false_positives=0, precision=1.0, recall=0.3076923076923077, false_negative_count=9)

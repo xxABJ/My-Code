@@ -1,0 +1,9 @@
+EXPERIMENT 12: LEGO-BLOCK SELECTOR
+limit: 10000
+last_ien: 10002
+blocked_ien: None
+completed_pairs: 4999
+pd_values: 734
+stored_predictions: 60
+actions: 5712
+block_counts: {'CURRENT_PAIR': 4975, 'FRONTIER_ADVANCE': 713, 'LOCAL_REPAIR': 24}

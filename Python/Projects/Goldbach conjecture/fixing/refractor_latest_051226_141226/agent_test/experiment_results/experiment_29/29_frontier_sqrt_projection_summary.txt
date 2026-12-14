@@ -1,0 +1,8 @@
+EXPERIMENT 29: FRONTIER SQRT PROJECTION
+limit: 250000
+genuine_fallback_states: 1641
+projection_successes: 104
+q1_successes: 49
+q2_successes: 55
+estimated_actions_saved: 3319
+blocked_ien: None

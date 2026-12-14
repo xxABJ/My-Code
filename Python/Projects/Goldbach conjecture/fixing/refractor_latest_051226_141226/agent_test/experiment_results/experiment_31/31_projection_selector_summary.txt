@@ -1,0 +1,5 @@
+EXPERIMENT 31: SIX-POINT PROJECTION SELECTOR
+limit: 250000
+action_reduction: 425
+pd_value_reduction: 43
+summary: [{'mode': 'control', 'completed_iens': 124999, 'blocked_ien': 0, 'actions': 136564, 'expression_actions': 126, 'projection_actions': 0, 'pd_values': 11817, 'fallback_occurrences': 1767}, {'mode': 'projection', 'completed_iens': 124999, 'blocked_ien': 0, 'actions': 136139, 'expression_actions': 130, 'projection_actions': 373, 'pd_values': 11774, 'fallback_occurrences': 1680}]

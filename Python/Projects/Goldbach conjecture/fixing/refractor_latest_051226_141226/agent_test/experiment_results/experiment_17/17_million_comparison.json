@@ -1,0 +1,37 @@
+[
+  {
+    "ien_limit": 100000,
+    "action_reduction": 16,
+    "causal_uses": 74,
+    "causal_pd_values": 5186,
+    "control_pd_values": 5156
+  },
+  {
+    "ien_limit": 250000,
+    "action_reduction": 285,
+    "causal_uses": 102,
+    "causal_pd_values": 11784,
+    "control_pd_values": 12015
+  },
+  {
+    "ien_limit": 500000,
+    "action_reduction": 198,
+    "causal_uses": 136,
+    "causal_pd_values": 22104,
+    "control_pd_values": 22228
+  },
+  {
+    "ien_limit": 750000,
+    "action_reduction": 476,
+    "causal_uses": 155,
+    "causal_pd_values": 31996,
+    "control_pd_values": 32393
+  },
+  {
+    "ien_limit": 1000000,
+    "action_reduction": 330,
+    "causal_uses": 178,
+    "causal_pd_values": 41830,
+    "control_pd_values": 42065
+  }
+]

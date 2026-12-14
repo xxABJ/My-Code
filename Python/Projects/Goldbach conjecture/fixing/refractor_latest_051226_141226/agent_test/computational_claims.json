@@ -1,0 +1,70 @@
+{
+  "package_type": "finite_computational_verification",
+  "not_a_proof": true,
+  "claims": {
+    "million_scale_completion": {
+      "source": "experiment_results/experiment_17/17_million_scale_summary.txt",
+      "limit": 1000000,
+      "causal_completed_pairs": 499999,
+      "control_completed_pairs": 499999,
+      "causal_blocked_ien": 0,
+      "control_blocked_ien": 0,
+      "final_action_reduction": 330
+    },
+    "expression_priority": {
+      "source": "experiment_results/experiment_26/26_expression_priority_summary.txt",
+      "limit": 250000,
+      "control_vs_expression_first_action_delta": 380,
+      "expression_only_vs_control_action_delta": 380
+    },
+    "projection_selector": {
+      "source": "experiment_results/experiment_31/31_projection_selector_summary.txt",
+      "limit": 250000,
+      "action_reduction": 425,
+      "pd_value_reduction": 43,
+      "projection_actions": 373,
+      "fallback_occurrences_control": 1767,
+      "fallback_occurrences_projection": 1680
+    },
+    "fallback_termination_audit": {
+      "source": "experiment_results/experiment_37/37_fallback_termination_summary.txt",
+      "limit": 250000,
+      "fallback_states_checked": 1641,
+      "counterexamples": 0,
+      "maximum_scan_actions": 474,
+      "blocked_ien": null
+    },
+    "cq1_certification_latency": {
+      "source": "experiment_results/experiment_38/38_cq1_certification_latency_summary.txt",
+      "fallback_states": 1641,
+      "max_scan_actions": 474,
+      "max_partner_reach_step": 474,
+      "max_certification_latency": 0,
+      "median_certification_latency": 0,
+      "states_with_zero_latency": 1641,
+      "states_with_positive_latency": 0
+    },
+    "cq1_quantifier_stress": {
+      "source": "experiment_results/experiment_39/39_cq1_quantifier_stress_summary.txt",
+      "fallback_states": 1641,
+      "structural_classes": 21,
+      "classes_with_positive_latency": 0,
+      "states_with_positive_latency": 0,
+      "maximum_class_latency": 0,
+      "largest_class_size": 486
+    },
+    "bound_checks": {
+      "source": "experiment_results/experiment_28/28_fallback_bound_summary.txt",
+      "max_dense_advance": 948,
+      "all_bounded_by_log2": false,
+      "all_bounded_by_sqrt": false,
+      "all_bounded_by_half_interval": true
+    }
+  },
+  "non_claims": [
+    "universal_goldbach_proof",
+    "universal_fallback_theorem",
+    "complete_expression_replacement_for_fallback",
+    "unconditional_O4_discharge"
+  ]
+}

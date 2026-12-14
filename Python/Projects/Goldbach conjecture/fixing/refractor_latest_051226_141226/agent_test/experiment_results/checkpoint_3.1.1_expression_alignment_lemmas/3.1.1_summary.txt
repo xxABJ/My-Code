@@ -1,0 +1,10 @@
+CHECKPOINT 3.1.1: EXPRESSION-ALIGNMENT LEMMAS
+Experiments: 22, 23, 24
+Aligned uses: 10
+Aligned dominant: 8
+Aligned equivalent: 2
+Aligned control-dominant: 0
+Aligned tradeoff: 0
+Lemma 01: control np1 - 2
+Lemma 02: control np1
+Lemma 03: control np2 - 2

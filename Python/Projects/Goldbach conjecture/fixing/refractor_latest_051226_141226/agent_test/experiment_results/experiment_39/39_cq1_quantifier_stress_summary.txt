@@ -1,0 +1,7 @@
+EXPERIMENT 39: CQ1 QUANTIFIER STRESS
+fallback_states: 1641
+structural_classes: 21
+classes_with_positive_latency: 0
+states_with_positive_latency: 0
+maximum_class_latency: 0
+largest_class_size: 486

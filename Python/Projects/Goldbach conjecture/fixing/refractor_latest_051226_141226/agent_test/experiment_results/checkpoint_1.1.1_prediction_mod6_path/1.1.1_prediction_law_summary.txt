@@ -1,0 +1,7 @@
+EXPERIMENT 04: PREDICTION LAW
+future_predictions: 241
+distance_equals_next_gap: 7
+distance_equals_next_gap_fraction: 0.0290
+future_by_branch: {'SMALLER_OR_EQUAL': 241}
+future_by_source: {'np2': 113, 'np2-2': 128}
+common_residuals: [(0, 7), (36, 6), (66, 6), (18, 5), (42, 5), (2, 4), (6, 4), (12, 4), (30, 4), (60, 4)]

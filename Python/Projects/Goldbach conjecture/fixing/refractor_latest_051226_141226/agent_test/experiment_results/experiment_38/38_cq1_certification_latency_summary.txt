@@ -1,0 +1,10 @@
+EXPERIMENT 38: CQ1 CERTIFICATION LATENCY
+fallback_states: 1641
+max_scan_actions: 474
+max_scan_actions_ien: 160304
+max_partner_reach_step: 474
+max_certification_latency: 0
+median_certification_latency: 0
+states_with_zero_latency: 1641
+states_with_positive_latency: 0
+position_profiles: {'both_scan_interval': 3, 'one_below_one_scan': 1638}

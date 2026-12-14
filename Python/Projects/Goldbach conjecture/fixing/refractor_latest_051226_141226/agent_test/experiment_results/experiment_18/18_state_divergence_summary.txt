@@ -1,0 +1,11 @@
+EXPERIMENT 18: STATE DIVERGENCE AFTER CAUSAL PREDICTION
+limit: 250000
+causal_uses: 102
+classifications: {'CONSISTENTLY_BENEFICIAL': 19, 'CONSISTENTLY_HARMFUL': 1, 'LATE_BENEFIT': 32, 'LATE_COST': 25, 'NEUTRAL': 25}
+source_classifications: [(('np2-2', 'CONSISTENTLY_BENEFICIAL'), 11), (('np2', 'LATE_BENEFIT'), 11), (('np2', 'NEUTRAL'), 11), (('np2-2', 'LATE_BENEFIT'), 9), (('np1-2', 'LATE_BENEFIT'), 8), (('np2', 'LATE_COST'), 8), (('np2-2', 'NEUTRAL'), 8), (('np2-2', 'LATE_COST'), 8), (('np1-2', 'NEUTRAL'), 6), (('np1-2', 'LATE_COST'), 5), (('np1', 'LATE_BENEFIT'), 4), (('np1-2', 'CONSISTENTLY_BENEFICIAL'), 4), (('np1', 'LATE_COST'), 4), (('np2', 'CONSISTENTLY_BENEFICIAL'), 3), (('np2-2', 'CONSISTENTLY_HARMFUL'), 1), (('np1', 'CONSISTENTLY_BENEFICIAL'), 1)]
+positive_10_ien: 23
+negative_10_ien: 1
+positive_25_ien: 38
+negative_25_ien: 4
+positive_100_ien: 51
+negative_100_ien: 26

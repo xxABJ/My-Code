@@ -1,0 +1,6 @@
+EXPERIMENT 36: STRUCTURAL ODD-LATTICE EXPRESSION
+limit: 250000
+fallback_states: 1550
+p_state_prime: 244
+q_in_pd: 668
+exact_hits: 94

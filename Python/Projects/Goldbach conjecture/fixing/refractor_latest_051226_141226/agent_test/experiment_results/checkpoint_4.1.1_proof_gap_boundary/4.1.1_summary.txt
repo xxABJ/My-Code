@@ -1,0 +1,7 @@
+CHECKPOINT 4.1.1: PROOF-GAP BOUNDARY
+Experiments: 25, 26, 27, 28
+Expression membership: 8 dominant, 2 equivalent, 0 regressive
+Expression policy: 380 fewer actions through 250000
+Genuine fallback states: 1641
+Maximum fallback candidates: 474
+Useful bound recovered: none beyond half interval

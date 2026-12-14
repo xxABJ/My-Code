@@ -1,0 +1,4 @@
+EXPERIMENT 11: STRONG FAMILY EXTENSION
+limit: 100000
+total_occurrences: 23
+family_summary: {'partner_5_np1': {'occurrences': 7, 'prime_occurrences': 4, 'next_frontier_occurrences': 1, 'last_occurrence': 12288, 'checkpoint_counts': {1000: 6, 5000: 6, 10000: 6, 25000: 7, 50000: 7, 100000: 7}}, 'partner_7_np1_minus_2': {'occurrences': 7, 'prime_occurrences': 6, 'next_frontier_occurrences': 0, 'last_occurrence': 12288, 'checkpoint_counts': {1000: 6, 5000: 6, 10000: 6, 25000: 7, 50000: 7, 100000: 7}}, 'partner_13_np1': {'occurrences': 9, 'prime_occurrences': 6, 'next_frontier_occurrences': 0, 'last_occurrence': 57344, 'checkpoint_counts': {1000: 4, 5000: 6, 10000: 7, 25000: 7, 50000: 8, 100000: 9}}}

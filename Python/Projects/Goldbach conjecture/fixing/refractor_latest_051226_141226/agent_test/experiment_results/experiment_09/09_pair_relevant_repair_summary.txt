@@ -1,0 +1,9 @@
+EXPERIMENT 09: PAIR-RELEVANT NP1 REPAIR
+cases: 404
+candidate_rows: 1212
+cases_resolved: 7
+relevant_pairs: 108
+exact_missing_pairs: 7
+false_relevant_pairs: 101
+exact_by_source: {'np1': 5, 'np1-2': 2}
+exact_rows: [{'ien': 12, 'source': 'np1', 'candidate': 7, 'complement': 5}, {'ien': 24, 'source': 'np1', 'candidate': 19, 'complement': 5}, {'ien': 48, 'source': 'np1', 'candidate': 43, 'complement': 5}, {'ien': 96, 'source': 'np1-2', 'candidate': 89, 'complement': 7}, {'ien': 224, 'source': 'np1', 'candidate': 211, 'complement': 13}, {'ien': 384, 'source': 'np1', 'candidate': 379, 'complement': 5}, {'ien': 768, 'source': 'np1-2', 'candidate': 761, 'complement': 7}]

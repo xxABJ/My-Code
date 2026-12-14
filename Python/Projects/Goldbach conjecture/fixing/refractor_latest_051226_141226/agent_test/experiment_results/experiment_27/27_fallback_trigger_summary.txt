@@ -1,0 +1,9 @@
+EXPERIMENT 27: FALLBACK TRIGGER
+limit: 250000
+fallback_records: 1641
+expression_completions_after_miss: 1
+maximum_actions: 474
+maximum_actions_ien: 160304
+maximum_candidates: 474
+maximum_candidates_ien: 160304
+blocked_ien: None

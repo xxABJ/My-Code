@@ -1,0 +1,6 @@
+EXPERIMENT 15 COMPARISON
+same_selected_pairs: False
+causal_prediction_uses: 74
+action_reduction: 16
+causal_action_total: 55094
+control_action_total: 55110

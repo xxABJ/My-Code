@@ -1,0 +1,26 @@
+predicates,true_positives,false_positives,precision,recall,false_negative_count
+prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_2 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+prediction_above_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+partner_below_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND hole_le_1 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND hole_le_2 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND prediction_above_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND partner_below_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND hole_le_2 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND prediction_above_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND partner_below_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9

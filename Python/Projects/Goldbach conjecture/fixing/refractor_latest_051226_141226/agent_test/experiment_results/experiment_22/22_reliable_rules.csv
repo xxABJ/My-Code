@@ -1,0 +1,284 @@
+predicates,true_positives,false_positives,precision,recall,false_negative_count
+prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_2 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+prediction_above_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+partner_below_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND hole_le_1 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND hole_le_2 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND prediction_above_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND partner_below_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+source_np1_minus_2 AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND hole_le_2 AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND prediction_above_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND partner_below_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_1 AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_2 AND prediction_above_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_2 AND partner_below_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_2 AND active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_2 AND f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_2 AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+hole_le_2 AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+prediction_above_dense AND partner_below_dense AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+prediction_above_dense AND active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+prediction_above_dense AND f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+prediction_above_dense AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+prediction_above_dense AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+partner_below_dense AND active_below_prediction AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+partner_below_dense AND f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+partner_below_dense AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+partner_below_dense AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+active_below_prediction AND f_below_ien AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+active_below_prediction AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+active_below_prediction AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+f_below_ien AND np1_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+f_below_ien AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+np1_positive AND np2_positive AND prediction_equals_np1_minus_2,4,0,1.0,0.3076923076923077,9
+gap_zero AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+source_np1_minus_2 AND gap_zero AND prediction_above_dense,3,0,1.0,0.23076923076923078,10
+source_np1_minus_2 AND gap_zero AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+source_np1_minus_2 AND hole_zero AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND hole_zero AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND hole_le_1 AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND hole_le_2 AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND prediction_above_dense AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND partner_below_dense AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND active_below_prediction AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND f_below_ien AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND np1_positive AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+gap_zero AND np2_positive AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND hole_le_1 AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND hole_le_2 AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND prediction_above_dense AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND partner_below_dense AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND active_below_prediction AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND f_below_ien AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND np1_positive AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+hole_zero AND np2_positive AND prediction_equals_np1_minus_2,3,0,1.0,0.23076923076923078,10
+source_np1 AND gap_zero,2,0,1.0,0.15384615384615385,11
+gap_zero AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_positive AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_zero AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_nonzero AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND hole_zero,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND hole_le_1,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND hole_le_2,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND prediction_above_dense,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND active_below_prediction,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND f_below_ien,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND np1_positive,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND np2_positive,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND prediction_mod6_1,2,0,1.0,0.15384615384615385,11
+source_np1 AND gap_zero AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+source_np1 AND hole_zero AND prediction_above_dense,2,0,1.0,0.15384615384615385,11
+source_np1 AND hole_zero AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+source_np1_minus_2 AND gap_zero AND prediction_mod6_5,2,0,1.0,0.15384615384615385,11
+source_np1_minus_2 AND gap_zero AND partner_mod6_5,2,0,1.0,0.15384615384615385,11
+source_np1_minus_2 AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+source_np1_minus_2 AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+source_np1_minus_2 AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+source_np1_minus_2 AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+source_np2_minus_2 AND gap_positive AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+source_np2_minus_2 AND hole_nonzero AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_zero AND hole_zero AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND hole_le_1 AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND hole_le_2 AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND prediction_above_dense AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND active_below_prediction AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND f_below_ien AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND np1_positive AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND np2_positive AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND prediction_mod6_1 AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+gap_zero AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+gap_zero AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND hole_le_1 AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND hole_le_2 AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND hole_nonzero AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND prediction_above_dense AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND partner_below_dense AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND active_below_prediction AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND f_below_ien AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND np1_positive AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND np2_positive AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND prediction_exceeds_np1 AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_zero AND hole_le_1 AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_zero AND hole_le_2 AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_zero AND prediction_above_dense AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_zero AND active_below_prediction AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_zero AND f_below_ien AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_zero AND np1_positive AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_zero AND np2_positive AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_zero AND prediction_mod6_1 AND prediction_equals_np1,2,0,1.0,0.15384615384615385,11
+hole_zero AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_zero AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_1 AND hole_nonzero AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_1 AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_1 AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_1 AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_1 AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_2 AND hole_nonzero AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_2 AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_2 AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_2 AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_le_2 AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+hole_nonzero AND prediction_above_dense AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_nonzero AND partner_below_dense AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_nonzero AND active_below_prediction AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_nonzero AND f_below_ien AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_nonzero AND np1_positive AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_nonzero AND np2_positive AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+hole_nonzero AND prediction_exceeds_np1 AND prediction_equals_np2_minus_2,2,0,1.0,0.15384615384615385,11
+prediction_above_dense AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+prediction_above_dense AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+prediction_above_dense AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+prediction_above_dense AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+partner_below_dense AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+partner_below_dense AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+partner_below_dense AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+partner_below_dense AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+active_below_prediction AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+active_below_prediction AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+active_below_prediction AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+active_below_prediction AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+f_below_ien AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+f_below_ien AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+f_below_ien AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+f_below_ien AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+np1_positive AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+np1_positive AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+np1_positive AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+np1_positive AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+np2_positive AND prediction_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+np2_positive AND prediction_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+np2_positive AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+np2_positive AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+prediction_mod6_1 AND partner_mod6_1 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+prediction_mod6_5 AND partner_mod6_5 AND prediction_equals_np1_minus_2,2,0,1.0,0.15384615384615385,11
+gap_positive AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+source_np1 AND gap_zero AND partner_below_dense,1,0,1.0,0.07692307692307693,12
+source_np1 AND gap_zero AND partner_mod6_1,1,0,1.0,0.07692307692307693,12
+source_np1 AND gap_zero AND partner_mod6_5,1,0,1.0,0.07692307692307693,12
+source_np1 AND hole_zero AND partner_mod6_1,1,0,1.0,0.07692307692307693,12
+source_np1 AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+source_np1_minus_2 AND gap_positive AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+source_np1_minus_2 AND hole_nonzero AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+source_np2_minus_2 AND prediction_below_peak AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+source_np2_minus_2 AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+source_np2_minus_2 AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+source_np2_minus_2 AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+gap_zero AND partner_below_dense AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+gap_zero AND prediction_mod6_1 AND partner_mod6_5,1,0,1.0,0.07692307692307693,12
+gap_zero AND prediction_mod6_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_zero AND partner_mod6_1 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+gap_zero AND partner_mod6_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_zero AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+gap_positive AND hole_le_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND hole_le_2 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND hole_nonzero AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND prediction_below_peak AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND prediction_above_dense AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND partner_below_dense AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND active_below_prediction AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND f_below_ien AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND np1_positive AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND np2_positive AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND prediction_mod6_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND prediction_mod6_5 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND partner_mod6_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+gap_positive AND partner_mod6_5 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_zero AND partner_below_dense AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+hole_zero AND prediction_mod6_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_zero AND partner_mod6_1 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+hole_zero AND partner_mod6_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_zero AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+hole_le_1 AND hole_nonzero AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_1 AND prediction_below_peak AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_1 AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_1 AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_1 AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_1 AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+hole_le_2 AND hole_nonzero AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_2 AND prediction_below_peak AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_2 AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_2 AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_2 AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_le_2 AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND prediction_below_peak AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND prediction_above_dense AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND partner_below_dense AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND active_below_prediction AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND f_below_ien AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND np1_positive AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND np2_positive AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND prediction_mod6_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND prediction_mod6_5 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND partner_mod6_1 AND prediction_equals_np1_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+hole_nonzero AND partner_mod6_5 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND prediction_above_dense AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND partner_below_dense AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND active_below_prediction AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND f_below_ien AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND np1_positive AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND np2_positive AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND prediction_mod6_5 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND partner_mod6_5 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_below_peak AND prediction_exceeds_np1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_above_dense AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_above_dense AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_above_dense AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_above_dense AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+partner_below_dense AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+partner_below_dense AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+partner_below_dense AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_prediction AND active_below_partner AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_prediction AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_prediction AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_prediction AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+active_below_partner AND f_below_ien AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_partner AND np1_positive AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_partner AND np2_positive AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_partner AND prediction_mod6_5 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_partner AND partner_mod6_5 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+active_below_partner AND prediction_exceeds_np1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+f_below_ien AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+f_below_ien AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+f_below_ien AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+np1_positive AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+np1_positive AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+np1_positive AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+np2_positive AND prediction_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+np2_positive AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+np2_positive AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+prediction_mod6_1 AND partner_mod6_1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+prediction_mod6_1 AND partner_mod6_5 AND prediction_equals_np1,1,0,1.0,0.07692307692307693,12
+prediction_mod6_1 AND prediction_exceeds_np1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12
+partner_mod6_1 AND prediction_exceeds_np1 AND prediction_equals_np2_minus_2,1,0,1.0,0.07692307692307693,12

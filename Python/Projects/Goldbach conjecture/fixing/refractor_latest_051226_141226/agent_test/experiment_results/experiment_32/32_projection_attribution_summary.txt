@@ -1,0 +1,7 @@
+EXPERIMENT 32: PROJECTION ATTRIBUTION
+limit: 250000
+projection_events: 373
+direct_fallback_removals: 30
+events_with_positive_indirect_effect: 145
+immediate_actions_saved: 89
+net_50_ien_fallback_reduction: 177

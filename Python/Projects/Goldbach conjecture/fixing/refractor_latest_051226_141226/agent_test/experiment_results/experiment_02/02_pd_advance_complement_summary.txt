@@ -1,0 +1,7 @@
+mode: complement
+transitions: 499
+pairs_found: 1
+pd_values: 1
+pd_tail: [2]
+state_valid: True
+first_failure: 6

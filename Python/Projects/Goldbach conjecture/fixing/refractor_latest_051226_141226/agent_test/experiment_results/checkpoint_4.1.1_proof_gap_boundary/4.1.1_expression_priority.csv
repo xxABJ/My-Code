@@ -1,0 +1,4 @@
+mode,completed_iens,blocked_ien,actions,prediction_actions,expression_actions,pd_values
+control,124999,0,136944,0,0,12015
+expression_only,124999,0,136564,126,126,11817
+expression_first,124999,0,136564,126,126,11817

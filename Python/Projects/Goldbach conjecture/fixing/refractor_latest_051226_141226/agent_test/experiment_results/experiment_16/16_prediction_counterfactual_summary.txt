@@ -1,0 +1,10 @@
+EXPERIMENT 16: PREDICTION COUNTERFACTUAL
+prediction_uses: 74
+classifications: {'PREVENTED_BACKFILL': 3, 'REPLACED_CURRENT_PAIR': 65, 'REPLACED_LOCAL_REPAIR': 6}
+source_classifications: [(('np2-2', 'REPLACED_CURRENT_PAIR'), 23), (('np2', 'REPLACED_CURRENT_PAIR'), 21), (('np1-2', 'REPLACED_CURRENT_PAIR'), 14), (('np1', 'REPLACED_CURRENT_PAIR'), 7), (('np1-2', 'REPLACED_LOCAL_REPAIR'), 4), (('np1', 'REPLACED_LOCAL_REPAIR'), 2), (('np2-2', 'PREVENTED_BACKFILL'), 2), (('np1-2', 'PREVENTED_BACKFILL'), 1)]
+immediate_actions_saved: 5
+positive_future_intervals: 35
+negative_future_intervals: 31
+total_control_interval_actions: 55104
+total_causal_interval_actions: 55088
+net_interval_reduction: 16

@@ -1,0 +1,8 @@
+EXPERIMENT 03: EXPRESSION PREDICTION
+prediction_records: 321
+future_predictions: 241
+known_or_backward_predictions: 80
+future_by_source: {'np2': 113, 'np2-2': 128}
+first_future_horizon: 2
+maximum_future_horizon: 322
+average_future_horizon: 108.96

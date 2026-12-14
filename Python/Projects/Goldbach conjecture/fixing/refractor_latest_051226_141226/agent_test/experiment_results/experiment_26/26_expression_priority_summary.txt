@@ -1,0 +1,5 @@
+EXPERIMENT 26: EXPRESSION PRIORITY
+limit: 250000
+control_vs_expression_first_action_delta: 380
+expression_only_vs_control_action_delta: 380
+summary: [{'mode': 'control', 'completed_iens': 124999, 'blocked_ien': 0, 'actions': 136944, 'prediction_actions': 0, 'expression_actions': 0, 'pd_values': 12015}, {'mode': 'expression_only', 'completed_iens': 124999, 'blocked_ien': 0, 'actions': 136564, 'prediction_actions': 126, 'expression_actions': 126, 'pd_values': 11817}, {'mode': 'expression_first', 'completed_iens': 124999, 'blocked_ien': 0, 'actions': 136564, 'prediction_actions': 126, 'expression_actions': 126, 'pd_values': 11817}]

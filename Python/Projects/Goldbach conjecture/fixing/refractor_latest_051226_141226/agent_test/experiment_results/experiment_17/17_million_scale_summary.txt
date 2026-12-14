@@ -1,0 +1,13 @@
+EXPERIMENT 17: ONE-MILLION SCALE
+limit: 1000000
+causal_completed_pairs: 499999
+control_completed_pairs: 499999
+causal_blocked_ien: 0
+control_blocked_ien: 0
+causal_prediction_uses: 178
+final_action_reduction: 330
+causal_action_total: 541621
+control_action_total: 541951
+causal_pd_values: 41830
+control_pd_values: 42065
+checkpoint_comparison: [{'ien_limit': 100000, 'action_reduction': 16, 'causal_uses': 74, 'causal_pd_values': 5186, 'control_pd_values': 5156}, {'ien_limit': 250000, 'action_reduction': 285, 'causal_uses': 102, 'causal_pd_values': 11784, 'control_pd_values': 12015}, {'ien_limit': 500000, 'action_reduction': 198, 'causal_uses': 136, 'causal_pd_values': 22104, 'control_pd_values': 22228}, {'ien_limit': 750000, 'action_reduction': 476, 'causal_uses': 155, 'causal_pd_values': 31996, 'control_pd_values': 32393}, {'ien_limit': 1000000, 'action_reduction': 330, 'causal_uses': 178, 'causal_pd_values': 41830, 'control_pd_values': 42065}]

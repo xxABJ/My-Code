@@ -1,0 +1,6 @@
+mode: control_no_action
+completed_ien_values: 49999
+causal_prediction_uses: 0
+action_count: 55110
+stored_predictions: 171
+blocked_ien: None

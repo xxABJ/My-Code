@@ -1,0 +1,10 @@
+EXPERIMENT 20: CLONED STATE EVOLUTION
+limit: 250000
+horizon_iens: 100
+states_tested: 102
+causal_dominant: 13
+control_dominant: 0
+equivalent: 89
+tradeoff: 0
+total_action_advantage: 117
+blocked_clones: 0

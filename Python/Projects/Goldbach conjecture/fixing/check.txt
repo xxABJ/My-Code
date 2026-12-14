@@ -1,0 +1,123 @@
+█
+█
+█***START***
+█
+█
+
+start()
+==========
+Next ien = 306
+ and PD = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 181, 191, 193, 227, 281]
+++++++++++
+
+en(x)
+==========
+Reaching the ending number when dividing by EN...
+
+IEN = 306
+
+expression:
+306 / 2 = 153.0
+
+---
+before while loops
+306
+
+after while loops
+153.0
+76.5
+
+Ending number reached when dividing by EN = 153.0.
+Loops = 2
+---
+++++++++++
+
+   en = 153.0
+
+   OLD PD list [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 181, 191, 193, 227, 281]
+
+   153.0 is not in PD, temporarily adding it as a prime.
+
+np(x)
+==========
+ Adding new prime/candidate   153   in PD...
+
+PD = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 181, 191, 193, 227, 281, 153]
+++++++++++
+
+   TEMP_NEW PD list [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 181, 191, 193, 227, 281, 153] 
+
+divisible_from_PD(x)
+==========
+Checking if 153.0 is divisible by any prime in PD.
+
+[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 181, 191, 193, 227, 281, 153]
+-> 3 from PD List is a divisor of 153.0.
+++++++++++
+
+   (dfpd) Divisible from PD result for 153.0 = 3
+
+   153.0 is divisible by 3 which is in PD.
+
+   Therefore 153.0 is not a prime number.
+
+   153.0 in PD, Removing it.
+   153.0 removed from PD.
+
+   PD = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 181, 191, 193, 227, 281]
+
+old _en = 153.0  ,   we (dfpd = 3) * (_en/dfpd = 51)
+
+new _en = 153
+
+
+
+Last prime in PD = 281
+
+expression: bPD * EN = f
+281 * 2 = 562
+
+f = 562
+
+BIGGER
+BIGGER
+BIGGER
+BIGGER
+BIGGER
+BIGGER
+BIGGER
+BIGGER
+BIGGER
+BIGGER
+BIGGER
+
+
+562 - 153 = 409 > 306
+we add new axiom?
+
+BIGGER
+NP1
+ien306 - _np281 = 25
+
+NP2
+306 - 25 = 281
+
+
+#@# 2
+25 is divisible by 5 in PD.
+
+Therefore 25 is not a prime number.
+
+trying to mirror mechanism of how we reuse 'PAIRS', but for the results ...
+original np1 = (ien - _np) 25
+we np1 (25) / divisor (5)
+
+new np1 = 5
+
+#@# 2.1
+MC returned True with np1_np2 = (79, 227)
+NP1 = 79
+NP2 = 227
+
+
+PD = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 181, 191, 193, 227, 281]

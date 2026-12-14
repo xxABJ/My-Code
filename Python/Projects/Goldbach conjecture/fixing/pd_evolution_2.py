@@ -19,6 +19,7 @@ def tempPD(PD, ien):
 
     def round_down_half_ien(ien):
 
+        # 98 gets not checked because of this
         ien = int(ien / 2)
 
 
@@ -30,16 +31,18 @@ def tempPD(PD, ien):
             tempPD_start = ien
             return tempPD_start
 
-    tempPD_start = round_down_half_ien(ien)
+    # tempPD_start = round_down_half_ien(ien)
 
 
-    for prime in PD:
-        if prime < tempPD_start:
-            continue
+    # for prime in PD:
+    #     if prime < tempPD_start:
+    #         continue
 
-        else:
-            startprime = PD.index(prime)
-            break
+    #     else:
+    #         startprime = PD.index(prime)
+    #         break
+
+    startprime = 2
 
 
     tempPD = PD[startprime:]
@@ -207,18 +210,18 @@ while ien < 10000:
         print(f"ms_amount = {ms_amount} and ms_sp_amount = {ms_sp_amount}\n")
 
 
-        ## key?
+        ## key? (only for ien = 8?)
         if ms_amount == ms_sp_amount:
 
-            print(f"\nmain shape = {main_shape} and main shape sp = {main_shape_sp} are the same.\n")
-            print(f"WE DO NOT subtract EN from ien2.\n")
+            print(f"\nmain shape = {main_shape} and main shape sp = {main_shape_sp} are the same.that is calculated by:\n\nms_amount = for _ in range(1, main_shape(  {main_shape}  ), 1)\n  if _ % 5 == 0:\n    ms_amount += 1\n  if _ % 10 == 0:\n    ms_amount += 1\n\nmain_shape_sp = int(main_shape(  {main_shape}  ) / 2).\n\nms_sp_amount = for _ in range(1, main_shape_sp(  {main_shape_sp}  ), 1)\n  if _ % 5 == 0:\n    ms_sp_amount += 1\n  if _ % 10 == 0:\n    ms_sp_amount += 1\n")
+            print(f"\nWE DO NOT subtract EN from ien2.\n")
             return False
 
 
         elif ms_amount != ms_sp_amount:
 
-            print(f"\nmain shape = {main_shape} is larger than main shape sp = {main_shape_sp}.\n")
-            print(f"WE MAY need to subtract EN from ien2.\n")
+            print(f"\nmain shape = {main_shape} is larger than main shape sp = {main_shape_sp} that is calculated by:\n\nms_amount = for _ in range(1, main_shape(  {main_shape}  ), 1)\n  if _ % 5 == 0:\n    ms_amount += 1\n  if _ % 10 == 0:\n    ms_amount += 1\n\nmain_shape_sp = int(main_shape(  {main_shape}  ) / 2).\n\nms_sp_amount = for _ in range(1, main_shape_sp(  {main_shape_sp}  ), 1)\n  if _ % 5 == 0:\n    ms_sp_amount += 1\n  if _ % 10 == 0:\n    ms_sp_amount += 1\n")
+            print(f"\nWE MAY need to subtract EN from ien2.\n")
             return True
 
 
@@ -263,7 +266,7 @@ while ien < 10000:
 #########
 
     print()
-    print(f"*\n*\n****START***\n*\n*")
+    print(f"█\n█\n█***START***\n█\n█")
     print()
 
     PD = sorted(PD)
@@ -296,9 +299,11 @@ while ien < 10000:
         print(f"   en = {_en}\n")
 
 
+        #@# Primes 1
         ## Initial Even Number (IEN) == 4
         if loops <= ien / 2 and ien == 4:
 
+            print("\n#@# Primes 1\n")
             print(f"Prime pairs are:\n  ( {_en} , {_en} ) = \n")
             if _en not in PD:
                 np(int(_en))
@@ -310,10 +315,23 @@ while ien < 10000:
             continue
 
 
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
+        #@# Primes 2
         ## Initial Even Number (IEN) / 2 == Two prime halves
-        #6, 10, 14, 22, 26, 34, 38, 46
+        #6, 10, 14, 22, 26, 34, 38, 46, 58, 62(1 ps r 31), 74, 
         elif loops <= ien / 2 and _en != 2 and divisible_from_PD(_en, PD, dfpd_output) == False and ien - _en == _en:
 
+            print("\n#@# Primes 2\n")
             print(f"Prime pairs are:\n  ( {_en} , {_en} ) = \n")
             if _en not in PD:
                 np(int(_en))
@@ -363,6 +381,7 @@ while ien < 10000:
 
 
             # 18, 30 ... Addition 1 ??
+
             if dfpd != False and _en != dfpd:
 
                 print(f"   {_en} is divisible by {dfpd} which is in PD.\n")
@@ -461,6 +480,17 @@ while ien < 10000:
             ## an extra +2 in the end? and why?
 
             # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
+            # BIGGER
             if f - _en > ien:
                 print("BIGGER\nBIGGER\nBIGGER\nBIGGER\nBIGGER\nBIGGER\nBIGGER\nBIGGER\nBIGGER\nBIGGER\nBIGGER\n")
                 print(f"\n{f} - {_en} = {f - _en} > {ien}\nwe add new axiom?\n")
@@ -473,6 +503,9 @@ while ien < 10000:
                 np2 = ien - np1
                 print(f"NP2\n{ien} - {np1} = {ien - np1}\n")
 
+                #patch
+                original_np2 = np2
+
 
                 ## need a check after [+2] with PD list (the "external" primechecker)
                 ## if not then we [+2]
@@ -482,10 +515,9 @@ while ien < 10000:
 
 
                 #@# 1
-
                 if (np1 == 1 and divisible_by_7(np2 + 1)) or (np2 == 1 and divisible_by_7(np1 + 1)): # incrementing by multiples of 7 - related to 7
 
-                    print(f"\n{np1} is not a prime number.\n")
+                    print(f"\n#@# 1\n{np1} is not a prime number.\n")
 
                     print(f"\n{f} - {_en} = {f - _en} -> + 1 = {f - _en + 1}\nwe add new axiom?\n")
                     increment = int((f - _en + 1) / 7)
@@ -494,11 +526,13 @@ while ien < 10000:
                     np1 = ien - (_bPD + increment)
 
                     if np1 not in PD:
+                        print(f"NP1 not in PD, adding np1 = {np1}\n")
                         np(int(np1))
 
                     np2 = ien - np1
                     
                     if np2 not in PD:
+                        print(f"NP2 not in PD, adding np2 = {np2}\n")
                         np(int(np2))
 
 
@@ -508,13 +542,14 @@ while ien < 10000:
                     
 
 
-                #@# 2
                 #32(ns46,44), 52(second prime skip 47 + invalid prime candidate 49 in list)
-                if divisible_from_PD(np1, PD, dfpd_output) != False and np1 != divisible_from_PD(np1, PD, dfpd_output):
+
+                #@# 2  (the only 3 primes that are seperatted by 2, in order << this does not make sense lol)
+                elif divisible_from_PD(np1, PD, dfpd_output) != False and np1 != divisible_from_PD(np1, PD, dfpd_output):
 
                     d_np1 = divisible_from_PD(np1, PD, dfpd_output)
 
-                    print(f"\n{np1} is divisible by {d_np1} in PD.\n")
+                    print(f"\n#@# 2\n{np1} is divisible by {d_np1} in PD.\n")
                     print(f"Therefore {np1} is not a prime number.\n")
 
                     print("trying to mirror mechanism of how we reuse 'PAIRS', but for the results ...")
@@ -530,44 +565,314 @@ while ien < 10000:
 
 
                     #@# 2.1
+                    #32(s ns46,44), 52, 
                     if mc_bool == True:
 
-                        print(f"MC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+                        print(f"#@# 2.1\nMC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+
+                        np1 = mc_np1_np2[0]
+                        np2 = mc_np1_np2[1]
 
                         if find_slips(np1, np2, slips, "BIGGER", "#@# 2.1"):
                             print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.1\n")
                             MC()
 
 
-                    #@# 2.2
+                    #@# 2.2    divisible_from_PD == FALSE
+                    #80(first slip 77)
                     elif mc_bool == False and divisible_from_PD(np2, PD, dfpd_output) == False:
 
                         dfpd_output = True
                         divisible_from_PD(np2, PD, dfpd_output)
                         dfpd_output = False
 
-                        
-                        if np1 not in PD:
-                            np(int(np1))
 
-                        print(f"MC returned False with np1 = {np1} and np2 = {np2}\n")
+                        print(f"#@# 2.2\nMC returned False with np1 = {np1} and np2 = {np2}\n")
                         print(f"divisible_from_PD returned FALSE for np2 = {np2}\n")
+                        print(f"ien = {ien}, np1 = {np1}, np2 = {np2}\n")
                         print(f"Recalculating np2 as ien - np1 ...\n")
 
-                        print(f"NP1\n{np1}\n")
-                        np2 = ien - np1
-                        print(f"NP2\nien ({ien}) - np1 ({np1}) = {ien - np1}\n")
 
-                        if np2 not in PD:
-                            np(int(np2))
+                        #guessing with divisor subtraction
+                        print(f"Trying to guess np1 and np2 by subtracting the divisor of np2 from np2 ...\n")
+                        divisor_valid_np1 = divisible_from_PD(int(d_np1), PD, dfpd_output)
+                        print(f"d_np1 = {d_np1}")
+                        print(f"#@# 2.2\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid_np1}\n")
+                        divisor_valid_np2 = divisible_from_PD(int(np2), PD, dfpd_output)
+                        print(f"np2 = {np2}")
+                        print(f"#@# 2.2\nDivisor valid check for np2 (divisible_from_PD(int(np2), PD, dfpd_output) = {np2}: {divisor_valid_np2}\n")
+                        print(f"divisor_valid_np1 = {divisor_valid_np1}, divisor_valid_np2 = {divisor_valid_np2}\n")
+                        #MC()
+                        if divisor_valid_np1 == False and divisor_valid_np2 == False:
+                            np2 = ien - int(d_np1)
+                            np1 = ien - np2
 
 
-                        if find_slips(np1, np2, slips, "BIGGER", "#@# 2.2"):
-                            print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.2\n")
+                            #@# 2.2.1 ADJUSTMENTS
+                            if divisible_from_PD(np2, PD, dfpd_output) != False and int(d_np1) in [3, 5]:
+
+                                #@# 2.2.1 - 3 & 5
+                                if int(d_np1) == 3:
+                                
+                                    print(f"1 #@# 2.2.1\nNew np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
+                                    print(f"we add +2 to divisor due to -EN-")
+                                    d_np1 = int(d_np1) + 2
+
+                                    print(f"New divisor for np1 after adding 2: {d_np1}\n")
+                                    print(f"new np2 = ien ({ien}) - divisor ({d_np1}) = {ien - int(d_np1)}\n")
+                                    np2 = ien - int(d_np1)
+
+                                    print(f"Updated np2 after adjusting divisor: {np2}\n")
+                                    print(f"new np1 = ien ({ien}) - np2 ({np2}) = {ien - np2}\n")
+                                    np1 = ien - np2
+
+                                    print(f"*1X*\nAfter adjusting divisor, np1 = {np1}, np2 = {np2}\n")
+                                    print(f"Checking if new np2 = {np2} is divisible by PD after adjustment...\n")
+                                    divisor_valid_np1 = divisible_from_PD(int(d_np1), PD, dfpd_output)
+                                    print(f"d_np1 = {d_np1}, divisor_valid_np1 = {divisor_valid_np1}")
+                                    print(f"#@# 2.2.1\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid_np1}\n")
+                                    divisor_valid_np2 = divisible_from_PD(int(np2), PD, dfpd_output)
+                                    print(f"np2 = {np2}, divisor_valid_np2 = {divisor_valid_np2}")
+                                    print(f"1 #@# 2.2.1\nDivisor valid check for np2 (divisible_from_PD(int(np2), PD, dfpd_output) = {np2}: {divisor_valid_np2}\n")
+                                    # print()
+                                    # print(f"divisor_valid_np1 = {divisor_valid_np1}")
+                                    # print(f"not divisor_valid_np1 = {not divisor_valid_np1}")
+                                    # print(f"divisor_valid_np2 = {divisor_valid_np2}")
+                                    # print(f"not divisor_valid_np2 = {not divisor_valid_np2}")
+
+                                   
+                                    # new divisor = int(d_np1) + 2 = (5)
+                                    if divisor_valid_np1 == False and divisor_valid_np2 == False:
+                                        np2 = ien - int(d_np1)
+                                        np1 = ien - np2
+
+                                        print(f"BIGGER\n#@# 2.2.1\n1X Adjustment\nNP1 = {np1}\n NP2 = {np2}\n")
+
+                                        if np1 not in PD:
+                                            print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                        if np2 not in PD:
+                                            print(f"NP2 not in PD, adding np2 = {np2}\n")
+
+
+                                        if find_slips(np1, np2, slips, "BIGGER", "#@# 2.2.1 1X Adjustment"):
+                                            print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.2.1 1X Adjustment\n")
+                                            MC()
+
+
+                                    # new divisor = int(d_np1) + 2 = 5 -> +2 = (7) ,, +2 again because of IEN 4 ?:
+                                    else:
+                                        
+                                        print(f"2 #@# 2.2.1\nNew np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
+                                        print(f"we add +2 to divisor due to -EN-")
+                                        d_np1 = int(d_np1) + 2
+
+                                        print(f"New divisor for np1 after adding 2: {d_np1}\n")
+                                        print(f"new np2 = ien ({ien}) - divisor ({d_np1}) = {ien - int(d_np1)}\n")
+                                        np2 = ien - int(d_np1)
+
+                                        print(f"Updated np2 after adjusting divisor: {np2}\n")
+                                        print(f"new np1 = ien ({ien}) - np2 ({np2}) = {ien - np2}\n")
+                                        np1 = ien - np2
+
+
+                                        print(f"*2X*\nAfter adjusting divisor, np1 = {np1}, np2 = {np2}\n")
+                                        print(f"Checking if new np2 = {np2} is divisible by PD after adjustment...\n")
+                                        divisor_valid_np1 = divisible_from_PD(int(d_np1), PD, dfpd_output)
+                                        print(f"d_np1 = {d_np1}, divisor_valid_np1 = {divisor_valid_np1}")
+                                        print(f"#@# 2.2.1\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid_np1}\n")
+                                        divisor_valid_np2 = divisible_from_PD(int(np2), PD, dfpd_output)
+                                        print(f"np2 = {np2}, divisor_valid_np2 = {divisor_valid_np2}")
+                                        print(f"2 #@# 2.2.1\nDivisor valid check for np2 (divisible_from_PD(int(np2), PD, dfpd_output) = {np2}: {divisor_valid_np2}\n")
+                                        # print()
+                                        # print(f"divisor_valid_np1 = {divisor_valid_np1}")
+                                        # print(f"not divisor_valid_np1 = {not divisor_valid_np1}")
+                                        # print(f"divisor_valid_np2 = {divisor_valid_np2}")
+                                        # print(f"not divisor_valid_np2 = {not divisor_valid_np2}")
+                                        if divisor_valid_np1 == False and divisor_valid_np2 == False:
+                                            np2 = ien - int(d_np1)
+                                            np1 = ien - np2
+
+                                            print(f"BIGGER\n#@# 2.2.1\n2X Adjustment\nNP1 = {np1}\n NP2 = {np2}\n")
+
+                                            if np1 not in PD:
+                                                print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                            if np2 not in PD:
+                                                print(f"NP2 not in PD, adding np2 = {np2}\n")
+
+
+                                            if find_slips(np1, np2, slips, "BIGGER", "#@# 2.2.1 2X Adjustment"):
+                                                print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.2.1 2X Adjustment\n")
+                                                MC()
+
+
+                                        else:
+                                            print(PD)
+                                            print(f"BIGGER\n#@# 2.2.1\nAFTER 2X ADJUSTEMENTS STILL DIVISIBLE BY PD\n")
+                                            MC()
+
+
+                                #@# 2.2.2 - 5 & 7
+                                elif int(d_np1) == 5:
+                                
+                                    print(f"1 #@# 2.2.2\nNew np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
+                                    print(f"we add +2 to divisor due to -EN-")
+                                    d_np1 = int(d_np1) + 2
+
+                                    print(f"New divisor for np1 after adding 2: {d_np1}\n")
+                                    print(f"new np2 = ien ({ien}) - divisor ({d_np1}) = {ien - int(d_np1)}\n")
+                                    np2 = ien - int(d_np1)
+
+                                    print(f"Updated np2 after adjusting divisor: {np2}\n")
+                                    print(f"new np1 = ien ({ien}) - np2 ({np2}) = {ien - np2}\n")
+                                    np1 = ien - np2
+
+                                    print(f"*1X*\nAfter adjusting divisor, np1 = {np1}, np2 = {np2}\n")
+                                    print(f"Checking if new np2 = {np2} is divisible by PD after adjustment...\n")
+                                    divisor_valid_np1 = divisible_from_PD(int(d_np1), PD, dfpd_output)
+                                    print(f"d_np1 = {d_np1}, divisor_valid_np1 = {divisor_valid_np1}")
+                                    print(f"#@# 2.2.2\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid_np1}\n")
+                                    divisor_valid_np2 = divisible_from_PD(int(np2), PD, dfpd_output)
+                                    print(f"np2 = {np2}, divisor_valid_np2 = {divisor_valid_np2}")
+                                    print(f"1 #@# 2.2.2\nDivisor valid check for np2 (divisible_from_PD(int(np2), PD, dfpd_output) = {np2}: {divisor_valid_np2}\n")
+                                    # print()
+                                    # print(f"divisor_valid_np1 = {divisor_valid_np1}")
+                                    # print(f"not divisor_valid_np1 = {not divisor_valid_np1}")
+                                    # print(f"divisor_valid_np2 = {divisor_valid_np2}")
+                                    # print(f"not divisor_valid_np2 = {not divisor_valid_np2}")
+
+                                   
+                                    # new divisor = int(d_np1) + 2 = (7)
+                                    if divisor_valid_np1 == False and divisor_valid_np2 == False:
+                                        np2 = ien - int(d_np1)
+                                        np1 = ien - np2
+
+                                        print(f"BIGGER\n#@# 2.2.2\n1X Adjustment\nNP1 = {np1}\n NP2 = {np2}\n")
+
+                                        if np1 not in PD:
+                                            print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                        if np2 not in PD:
+                                            print(f"NP2 not in PD, adding np2 = {np2}\n")
+
+
+                                        if find_slips(np1, np2, slips, "BIGGER", "#@# 2.2.2 1X Adjustment"):
+                                            print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.2.2 1X Adjustment\n")
+                                            MC()
+
+
+                                    # new divisor = int(d_np1) + 2 = 5 -> +2 = (9) ,, +2 again because of IEN 4 ?:
+                                    else:
+
+                                        print(f"2 #@# 2.2.2\nNew np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
+                                        print(f"we add +2 to divisor due to -EN-")
+                                        d_np1 = int(d_np1) + 2
+
+                                        print(f"New divisor for np1 after adding 2: {d_np1}\n")
+                                        print(f"new np2 = ien ({ien}) - divisor ({d_np1}) = {ien - int(d_np1)}\n")
+                                        np2 = ien - int(d_np1)
+
+                                        print(f"Updated np2 after adjusting divisor: {np2}\n")
+                                        print(f"new np1 = ien ({ien}) - np2 ({np2}) = {ien - np2}\n")
+                                        np1 = ien - np2
+
+
+                                        print(f"*2X*\nAfter adjusting divisor, np1 = {np1}, np2 = {np2}\n")
+                                        print(f"Checking if new np2 = {np2} is divisible by PD after adjustment...\n")
+                                        divisor_valid_np1 = divisible_from_PD(int(d_np1), PD, dfpd_output)
+                                        print(f"d_np1 = {d_np1}, divisor_valid_np1 = {divisor_valid_np1}")
+                                        print(f"#@# 2.2.2\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid_np1}\n")
+                                        divisor_valid_np2 = divisible_from_PD(int(np2), PD, dfpd_output)
+                                        print(f"np2 = {np2}, divisor_valid_np2 = {divisor_valid_np2}")
+                                        print(f"2 #@# 2.2.2\nDivisor valid check for np2 (divisible_from_PD(int(np2), PD, dfpd_output) = {np2}: {divisor_valid_np2}\n")
+                                        # print()
+                                        # print(f"divisor_valid_np1 = {divisor_valid_np1}")
+                                        # print(f"not divisor_valid_np1 = {not divisor_valid_np1}")
+                                        # print(f"divisor_valid_np2 = {divisor_valid_np2}")
+                                        # print(f"not divisor_valid_np2 = {not divisor_valid_np2}")
+                                        if divisor_valid_np1 == False and divisor_valid_np2 == False:
+                                            np2 = ien - int(d_np1)
+                                            np1 = ien - np2
+
+                                            print(f"BIGGER\n#@# 2.2.2\n2X Adjustment\nNP1 = {np1}\n NP2 = {np2}\n")
+
+                                            if np1 not in PD:
+                                                print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                            if np2 not in PD:
+                                                print(f"NP2 not in PD, adding np2 = {np2}\n")
+
+
+                                            if find_slips(np1, np2, slips, "BIGGER", "#@# 2.2.2 2X Adjustment"):
+                                                print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.2.2 2X Adjustment\n")
+                                                MC()
+
+
+                                        else:
+                                            print(PD)
+
+                                            print("2X np1 is 9 and therefore this is not valid")
+
+                                            print(f"lets try to check that np2 - np1 when np1 == 9 ")
+
+                                            print("trying to find pairs with already calculated np2")
+                                            print(f"np2 = {np2}\n")
+
+                                            np2_check = divisible_from_PD(np2, PD, dfpd_output)
+                                            print(f"np2_check = {np2_check}\n")
+
+                                            if np2_check == False:
+
+                                                if np2 not in PD:
+                                                    print(f"NP2 not in PD, adding np2 = {np2}\n")
+                                                    np(int(np2))
+
+                                                # checking with np2
+                                                print(f"Calling MC with np2 = {np2}, ien = {ien}\n")
+                                                mc_bool, mc_np1_np2 = MC(PD, np2, ien)
+
+                                                if mc_bool == True:
+
+                                                    print(f"MC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+
+                                                    np1 = mc_np1_np2[0]
+                                                    np2 = mc_np1_np2[1]
+
+                                                else:
+                                                    print(f"MC returned False with np2 = {np2}, ien = {ien}")
+                                                    MC()
+
+
+                                            else:
+                                                print(f"np2 = {np2} is divisible by PD, no need to call MC")
+                                                print(f"BIGGER\n#@# 2.2.2\nAFTER 2X ADJUSTEMENTS STILL DIVISIBLE BY PD\n")
+                                                print("what to do now?")
+                                                MC()
+
+
+                            #@# 2.2.3
+                            #70,
+                            else:
+
+                                print("#@# 2.2.3\n")
+                                print(f"BIGGER\n#@# 2.2.3\nNew np1 = {np1}, New np2 = {np2}\n\n")
+
+                                if np1 not in PD:
+                                    print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                    np(int(np1))
+                                if np2 not in PD:
+                                    print(f"NP2 not in PD, adding np2 = {np2}\n")
+                                    np(int(np2))
+
+
+                                if find_slips(np1, np2, slips, "BIGGER", "#@# 2.2.3"):
+                                    print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.2.3\n")
+                                    MC()
+
+                        else:
+                            print(f"I AM HERE\ndivisible_from_PD(d_np1, PD, dfpd_output) = {divisible_from_PD(d_np1, PD, dfpd_output)}\ndivisible_from_PD(np2, PD, dfpd_output) = {divisible_from_PD(np2, PD, dfpd_output)}\n\nA condition for first np2 which returns  true  to divisible_from_PD")
+                            print(f"ien = {ien}, np1 = {np1}, np2 = {np2}\n")
                             MC()
 
 
-                    #@# 2.3
+                    #@# 2.3    divisible_from_PD == TRUE
                     ###### +2 to divisor (which makes it 5) maybe because EN?
                     ###### or +4 to divisor (which makes it 7) maybe because of ien can not have a NEW STANDPOINT due to it being the very first pairs primes and it is the one that triggers the variable pairs = True. ???
                     elif mc_bool == False and divisible_from_PD(np2, PD, dfpd_output) != False:
@@ -577,26 +882,29 @@ while ien < 10000:
                         dfpd_output = False
 
 
-                        print(f"MC returned False with np1 = {np1} and np2 = {np2}\n")
+                        print(f"#@# 2.3\nMC returned False with np1 = {np1} and np2 = {np2}\n")
                         print(f"divisible_from_PD returned TRUE for np2 = {np2}\n")
+                        print(f"ien = {ien}, np1 = {np1}, np2 = {np2}\n")
+                        print(f"Recalculating np2 as ien - np1 ...\n")
                         #MC()
 
 
                         #guessing with divisor subtraction
                         print(f"Trying to guess np1 and np2 by subtracting the divisor of np2 from np2 ...\n")
                         divisor_valid = divisible_from_PD(int(d_np1), PD, dfpd_output)
-                        print(f"Divisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
+                        print(f"#@# 2.3\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
                         if not divisor_valid:
                             np2 = ien - int(d_np1)
                             np1 = ien - np2
 
 
-                            #@# 2.3.1
+                            #@# 2.3.1 ADJUSTMENTS
                             if divisible_from_PD(np2, PD, dfpd_output) != False and int(d_np1) in [3, 5]:
 
+                                #@# 2.3.1 - 3 & 5
                                 if int(d_np1) == 3:
                                 
-                                    print(f"New np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
+                                    print(f"1 #@# 2.3.1\nNew np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
                                     print(f"we add +2 to divisor due to -EN-")
                                     d_np1 = int(d_np1) + 2
 
@@ -611,7 +919,7 @@ while ien < 10000:
                                     print(f"After adjusting divisor, np1 = {np1}, np2 = {np2}\n")
                                     print(f"Checking if new np2 = {np2} is divisible by PD after adjustment...\n")
                                     divisor_valid = divisible_from_PD(int(d_np1), PD, dfpd_output)
-                                    print(f"Divisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
+                                    print(f"1 #@# 2.3.1\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
 
                                    
                                     # new divisor = int(d_np1) + 2 = (5)
@@ -621,11 +929,21 @@ while ien < 10000:
 
                                         print(f"BIGGER\n#@# 2.3.1\n1X Adjustment\nNP1 = {np1}\n NP2 = {np2}\n")
 
+                                        if np1 not in PD:
+                                            print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                        if np2 not in PD:
+                                            print(f"NP2 not in PD, adding np2 = {np2}\n")
+
+
+                                        if find_slips(np1, np2, slips, "BIGGER", "#@# 2.3.1 1X Adjustment"):
+                                            print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.3.1 1X Adjustment\n")
+                                            MC()
+
 
                                     # new divisor = int(d_np1) + 2 = 5 -> +2 = (7) ,, +2 again because of IEN 4 ?:
                                     else:
                                         
-                                        print(f"New np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
+                                        print(f"2 #@# 2.3.1\nNew np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
                                         print(f"we add +2 to divisor due to -EN-")
                                         d_np1 = int(d_np1) + 2
 
@@ -641,23 +959,34 @@ while ien < 10000:
                                         print(f"*2X*\nAfter adjusting divisor, np1 = {np1}, np2 = {np2}\n")
                                         print(f"Checking if new np2 = {np2} is divisible by PD after adjustment...\n")
                                         divisor_valid = divisible_from_PD(int(d_np1), PD, dfpd_output)
-                                        print(f"Divisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
+                                        print(f"2 #@# 2.3.1\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
                                         if not divisor_valid:
                                             np2 = ien - int(d_np1)
                                             np1 = ien - np2
 
                                             print(f"BIGGER\n#@# 2.3.1\n2X Adjustment\nNP1 = {np1}\n NP2 = {np2}\n")
 
+                                            if np1 not in PD:
+                                                print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                            if np2 not in PD:
+                                                print(f"NP2 not in PD, adding np2 = {np2}\n")
+
+
+                                            if find_slips(np1, np2, slips, "BIGGER", "#@# 2.3.1 2X Adjustment"):
+                                                print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.3.1 2X Adjustment\n")
+                                                MC()
+
 
                                         else:
-                                            print(f"BIGGER\n#@# 2.3.1\nAFTER 2 ADJUSTEMENTS STILL DIVISIBLE BY PD\n")
+                                            print(PD)
+                                            print(f"BIGGER\n#@# 2.3.1\nAFTER 2X ADJUSTEMENTS STILL DIVISIBLE BY PD\n")
                                             MC()
 
 
-                                #@# 2.3.2
+                                #@# 2.3.2 - 5 & 7
                                 elif int(d_np1) == 5:
                                 
-                                    print(f"New np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
+                                    print(f"1 #@# 2.3.2\nNew np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
                                     print(f"we add +2 to divisor due to -EN-")
                                     d_np1 = int(d_np1) + 2
 
@@ -672,7 +1001,7 @@ while ien < 10000:
                                     print(f"After adjusting divisor, np1 = {np1}, np2 = {np2}\n")
                                     print(f"Checking if new np2 = {np2} is divisible by PD after adjustment...\n")
                                     divisor_valid = divisible_from_PD(int(d_np1), PD, dfpd_output)
-                                    print(f"Divisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
+                                    print(f"1 #@# 2.3.2\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
 
                                    
                                     # new divisor = int(d_np1) + 2 = (7)
@@ -682,11 +1011,21 @@ while ien < 10000:
 
                                         print(f"BIGGER\n#@# 2.3.2\n1X Adjustment\nNP1 = {np1}\n NP2 = {np2}\n")
 
+                                        if np1 not in PD:
+                                            print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                        if np2 not in PD:
+                                            print(f"NP2 not in PD, adding np2 = {np2}\n")
+
+
+                                        if find_slips(np1, np2, slips, "BIGGER", "#@# 2.3.2 1X Adjustment"):
+                                            print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.3.2\n")
+                                            MC()
+
 
                                     # new divisor = int(d_np1) + 2 = 5 -> +2 = (9) ,, +2 again because of IEN 4 ?:
                                     else:
                                         
-                                        print(f"New np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
+                                        print(f"2 #@# 2.3.2\nNew np2 = {np2} is divisible by {divisible_from_PD(np2, PD, dfpd_output)} in PD.\n")
                                         print(f"we add +2 to divisor due to -EN-")
                                         d_np1 = int(d_np1) + 2
 
@@ -702,27 +1041,61 @@ while ien < 10000:
                                         print(f"*2X*\nAfter adjusting divisor, np1 = {np1}, np2 = {np2}\n")
                                         print(f"Checking if new np2 = {np2} is divisible by PD after adjustment...\n")
                                         divisor_valid = divisible_from_PD(int(d_np1), PD, dfpd_output)
-                                        print(f"Divisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
+                                        print(f"2 #@# 2.3.2\nDivisor valid check for d_np1 (divisible_from_PD(int(d_np1), PD, dfpd_output) = {d_np1}: {divisor_valid}\n")
                                         if not divisor_valid:
                                             np2 = ien - int(d_np1)
                                             np1 = ien - np2
 
                                             print(f"BIGGER\n#@# 2.3.2\n2X Adjustment\nNP1 = {np1}\n NP2 = {np2}\n")
 
+                                            if np1 not in PD:
+                                                print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                            if np2 not in PD:
+                                                print(f"NP2 not in PD, adding np2 = {np2}\n")
+
+                                            if find_slips(np1, np2, slips, "BIGGER", "#@# 2.3.2 2X Adjustment"):
+                                                print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.3.2\n")
+                                                MC()
+
 
                                         else:
-                                            print(f"BIGGER\n#@# 2.3.2\nAFTER 2 ADJUSTEMENTS STILL DIVISIBLE BY PD\n")
+                                            print(PD)
+                                            print(f"BIGGER\n#@# 2.3.2\nAFTER 2X ADJUSTEMENTS STILL DIVISIBLE BY PD\n")
                                             MC()
 
 
+                            #@# 2.3.3
+                            else:
+
+                                print("#@# 2.3.3\n")
+                                print(f"BIGGER\n#@# 2.3.3\nNew np1 = {np1}, New np2 = {np2}\n\n")
+
+                                if np1 not in PD:
+                                    print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                    np(int(np1))
+                                if np2 not in PD:
+                                    print(f"NP2 not in PD, adding np2 = {np2}\n")
+                                    np(int(np2))
 
 
-                            print(f"BIGGER\n#@# 2.3\nNew np1 = {np1}, New np2 = {np2}\n")
+                                if find_slips(np1, np2, slips, "BIGGER", "#@# 2.3.3"):
+                                    print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.3.3\n")
+                                    MC()
 
 
-                            if find_slips(np1, np2, slips, "BIGGER", "#@# 2.3"):
-                                print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.3\n")
-                                MC()                            
+                    #@# 2.4 (2.3.4 or 2.3 or 2.2.4 or 2.2)
+                    else:
+                        print(f"#@# 2.4\n(2.3.4 or 2.3 or 2.2.4 or 2.2)\nNo valid adjustments found for np1 and np2.\n")
+                        print(f"#@# 2.4\n(2.3.4 or 2.3 or 2.2.4 or 2.2)\nNo valid adjustments found for np1 and np2.\n")
+                        print(f"#@# 2.4\n(2.3.4 or 2.3 or 2.2.4 or 2.2)\nNo valid adjustments found for np1 and np2.\n")
+
+                        print(f"ien = {ien}")
+                        print(f"np1 = {np1}, np2 = {np2}\n")
+                        MC()
+
+
+                    print(f"\nPD = {PD}")                    
+
 
 
                         # else:
@@ -736,7 +1109,7 @@ while ien < 10000:
 
                     d_np2 = divisible_from_PD(np2, PD, dfpd_output)
 
-                    print(f"\n{np2} is divisible by {d_np2} in PD.\n")
+                    print(f"\n#@# 3\n{np2} is divisible by {d_np2} in PD.\n")
                     print(f"Therefore {np2} is not a prime number.\n")
 
                     print("trying to mirror mechanism of how we reuse 'PAIRS', but for the results ...")
@@ -747,12 +1120,14 @@ while ien < 10000:
                     print(f"new np1 = {np1}\n")
 
                     if np1 not in PD:
+                        print(f"NP1 not in PD, adding np1 = {np1}\n")
                         np(int(np1))
 
                     np2 = ien - np1
                     print(f"NP2\nien ({ien}) - np1 ({np1}) = {ien - np1}\n")
 
                     if np2 not in PD:
+                        print(f"NP2 not in PD, adding np2 = {np2}\n")
                         np(int(np2))
 
 
@@ -763,22 +1138,63 @@ while ien < 10000:
 
 
                 #@# 4
-                #20, 44, 50(is checking here for check_tempPD correct?), 
+                #20, 44, 50(is checking here for check_tempPD correct?),
+
+                #20, 44, 50, 54, 56, 68, 72, 78, 
                 else:
 
-                    if np1 not in PD:
-                        np(int(np1))
 
-                    if np2 not in PD:
-                        np(int(np2))
+                    mc_bool, mc_np1_np2 = MC(PD, np2, ien)
 
 
-                    if find_slips(np1, np2, slips, "BIGGER", "#@# 4"):
-                        print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 4\n")
+                    #@# 2.1
+                    #32(s ns46,44), 52, 
+                    if mc_bool == True:
+
+                        print(f"#@# 2.1\nMC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+
+                        np1 = mc_np1_np2[0]
+                        np2 = mc_np1_np2[1]
+
+                        if find_slips(np1, np2, slips, "BIGGER", "#@# 2.1"):
+                            print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 2.1\n")
+                            MC()
+
+
+                        print("\n#@# 4\nEntering the final else block for BIGGER.\n")
+
+                        if np1 not in PD:
+                            print(f"NP1 not in PD, adding np1 = {np1}\n")
+                            np(int(np1))
+
+                        if np2 not in PD:
+                            print(f"NP2 not in PD, adding np2 = {np2}\n")
+                            np(int(np2))
+
+
+                        if find_slips(np1, np2, slips, "BIGGER", "#@# 4"):
+                            print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in BIGGER, #@# 4\n")
+                            MC()
+
+                        print(f"\nPD = {PD}\n")
+
+                    else:
+                        print(f"MC returned False for np2 = {np2} and ien = {ien}\n")
                         MC()
 
 
 
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
+            #SMALLER OR EQUAL
             #SMALLER OR EQUAL
             elif f - _en <= ien:
                 print("SMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\nSMALLER OR EQUAL\n")
@@ -801,7 +1217,7 @@ while ien < 10000:
                 #42
                 if (np1 == 1 and divisible_by_7(np2 + 1)) or (np2 == 1 and divisible_by_7(np1 + 1)): # incrementing by multiples of 7 - related to 7
 
-                    print(f"\n{np1} is not a prime number.\n")
+                    print(f"\n#@# 1\n{np1} is not a prime number.\n")
 
                     print(f"\n{f} - {_en} = {f - _en} -> + 1 = {f - _en + 1}\nwe add new axiom?\n")
                     increment = int((f - _en + 1) / 7)
@@ -810,11 +1226,13 @@ while ien < 10000:
                     np1 = ien - (_bPD + increment)
 
                     if np1 not in PD:
+                        print(f"NP1 not in PD, adding np1 = {np1}\n")
                         np(int(np1))
 
                     np2 = ien - np1
                     
                     if np2 not in PD:
+                        print(f"NP2 not in PD, adding np2 = {np2}\n")
                         np(int(np2))
 
 
@@ -824,17 +1242,17 @@ while ien < 10000:
 
 
                 #@# 1.1
-                #if np1 in PD and np2 in PD:
+                #if np1 in PD or np2 in PD:
                 elif np1 == 1 or np2 == 1:
 
                     if np1 == 1:
-                        print(f"np1 is 1, which is not a prime number.\n")
+                        print(f"#@# 1.1\nnp1 is 1, which is not a prime number.\n")
                         MC()
 
 
                     #@# 1.1.1
                     if np2 == 1:
-                        print(f"np2 is 1, which is not a prime number.\n")
+                        print(f"#@# 1.1.1\n#@# 1.1.1\nnp2 is 1, which is not a prime number.\n")
 
 
                         # maybe np1 is used too later??
@@ -862,7 +1280,7 @@ while ien < 10000:
 
                     d_np1 = divisible_from_PD(np1, PD, dfpd_output)
 
-                    print(f"\n{np1} is divisible by {d_np1} in PD.\n")
+                    print(f"\n#@# 2\n{np1} is divisible by {d_np1} in PD.\n")
                     print(f"Therefore {np1} is not a prime number.\n")
 
                     print("trying to mirror mechanism of how we reuse 'PAIRS', but for the results ...")
@@ -877,16 +1295,22 @@ while ien < 10000:
 
 
                     #@# 2.1
+                    #36, 
                     if mc_bool == True:
 
-                        print(f"MC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+                        print(f"#@# 2.1\nMC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+
+                        np1 = mc_np1_np2[0]
+                        np2 = mc_np1_np2[1]
 
                         if find_slips(np1, np2, slips, "SMALLER OR EQUAL", "#@# 2.1"):
                             print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in SMALLER OR EQUAL, #@# 2.1\n")
                             MC()
 
 
-                    #@# 2.2
+
+                    #@# 2.2   divisible_from_PD = FALSE
+                    #40
                     elif mc_bool == False and divisible_from_PD(np2, PD, dfpd_output) == False:
 
                         dfpd_output = True
@@ -895,9 +1319,10 @@ while ien < 10000:
 
                         
                         if np1 not in PD:
+                            print(f"NP1 not in PD, adding np1 = {np1}\n")
                             np(int(np1))
 
-                        print(f"MC returned False with np1 = {np1} and np2 = {np2}\n")
+                        print(f"#@# 2.2\nMC returned False with np1 = {np1} and np2 = {np2}\n")
                         print(f"divisible_from_PD returned FALSE for np2 = {np2}\n")
                         print(f"Recalculating np2 as ien - np1 ...\n")
 
@@ -906,6 +1331,7 @@ while ien < 10000:
                         print(f"NP2\nien ({ien}) - np1 ({np1}) = {ien - np1}\n")
 
                         if np2 not in PD:
+                            print(f"NP2 not in PD, adding np2 = {np2}\n")
                             np(int(np2))
 
 
@@ -915,7 +1341,8 @@ while ien < 10000:
 
 
 
-                    #@# 2.3
+                    #@# 2.3   divisible_from_PD = TRUE
+                    #28, 76
                     elif mc_bool == False and divisible_from_PD(np2, PD, dfpd_output) != False:
 
                         dfpd_output = True
@@ -923,7 +1350,7 @@ while ien < 10000:
                         dfpd_output = False
 
 
-                        print(f"MC returned False with np1 = {np1} and np2 = {np2}\n")
+                        print(f"#@# 2.3\nMC returned False with np1 = {np1} and np2 = {np2}\n")
                         print(f"divisible_from_PD returned TRUE for np2 = {np2}\n")
 
 
@@ -934,7 +1361,15 @@ while ien < 10000:
                         if not divisor_valid:
                             np2 = ien - int(d_np1)
                             np1 = ien - np2
-                            print(f"SMALLER OR EQUAL\n#@# 2\nNew NP1 = {np1}\n New NP22 = {np2}\n")
+                            print(f"SMALLER OR EQUAL\n#@# 2.3\nNew NP1 = {np1}\n New NP2 = {np2}\n")
+
+                            print()
+                            if np1 not in PD:
+                                print(f"NP1 not in PD, adding np1 = {np1}\n")
+                                np(int(np1))
+                            if np2 not in PD:
+                                print(f"NP2 not in PD, adding np2 = {np2}\n")
+                                np(int(np2))
 
 
                             if find_slips(np1, np2, slips, "SMALLER OR EQUAL", "#@# 2.3"):
@@ -943,18 +1378,30 @@ while ien < 10000:
 
 
                         else:
-                            print(f"SMALLER OR EQUAL\n#@# 2\nDivisor subtraction did not yield a valid guess for np1 and np2.\n")
+                            print(f"SMALLER OR EQUAL\n#@# 2.3\nDivisor subtraction did not yield a valid guess for np1 and np2.\n")
                             MC(PD)
 
 
 
-                #@# 3
+                    #@# 2.4
+                    else:
+                        print(f"SMALLER OR EQUAL\n#@# 2.3\nNo valid guess could be made for np1 and np2.\n")
+                        print("mirror of bigger 2.2 & 2.3 is required probably")
+                        MC(PD)
+
+
+                    print(f"\nPD = {PD}")
+
+
+                #@# 3 (why at ien 162, NP2 = -31 -> {162 - 193}) thinking of graph
                 #28
+
+                #28, 364(first slip after abs fix & tempPD fix)
                 elif divisible_from_PD(np2, PD, dfpd_output) != False and np2 != divisible_from_PD(np2, PD, dfpd_output):
 
                     d_np2 = divisible_from_PD(np2, PD, dfpd_output)
 
-                    print(f"\n{np2} is divisible by {d_np2} in PD.\n")
+                    print(f"\n#@# 3\n{np2} is divisible by {d_np2} in PD.\n")
                     print(f"Therefore {np2} is not a prime number.\n")
 
                     print("trying to mirror mechanism of how we reuse 'PAIRS', but for the results ...")
@@ -964,32 +1411,127 @@ while ien < 10000:
                     np1 = f - np2
                     print(f"new np1 = {np1}\n")
 
-                    if np1 not in PD:
+                    if abs(np1) not in PD and divisible_from_PD(np1, PD, dfpd_output) == False:
+                        print(f"NP1 not in PD, adding np1 = {np1}\n")
                         np(int(np1))
 
                     np2 = ien - np1
                     print(f"NP2\nien ({ien}) - np1 ({np1}) = {ien - np1}\n")
 
-                    if np2 not in PD:
+                    if abs(np2) not in PD and divisible_from_PD(np2, PD, dfpd_output) == False:
+                        print(f"NP2 not in PD, adding np2 = {np2}\n")
                         np(int(np2))
 
 
                     if find_slips(np1, np2, slips, "SMALLER OR EQUAL", "#@# 3"):
                         print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in SMALLER OR EQUAL, #@# 3\n")
-                        MC()
+
+                        print(f"\n checking if ien {ien} has the other pair already in PD\n  from recent NP1 = {np1} or NP2 = {np2}\n")
+
+                        np1_check = divisible_from_PD(np1, PD, dfpd_output)
+                        np2_check = divisible_from_PD(np2, PD, dfpd_output)
+
+                        print(f"Recent NP1 divisible from PD = {np1_check}\nRecent NP2 divisible from PD = {np2_check}\n")
+
+                        if np1_check != False or np2_check != False:
+
+                            if np1_check == False and np2_check != False:
+
+                                # if np2 in PD:
+                                #     print(f"   {np2} in PD, Removing it.")
+                                #     PD.remove(np2)
+                                #     print(f"   Removed {np2} from PD.")
+
+
+                                # checking with recent np1
+                                print(f"Calling MC with np1 = {np1}, ien = {ien}\n")
+                                mc_bool, mc_np1_np2 = MC(PD, np1, ien)
+
+                                if mc_bool == True:
+
+                                    print(f"MC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+
+                                    np1 = mc_np1_np2[0]
+                                    np2 = mc_np1_np2[1]
+
+                            elif np2_check == False and np1_check != False:
+
+                                # if np1 in PD:
+                                #     print(f"   {np1} in PD, Removing it.")
+                                #     PD.remove(np1)
+                                #     print(f"   Removed {np1} from PD.")
+
+                                # checking with recent np2
+                                print(f"Calling MC with np2 = {np2}, ien = {ien}\n")
+                                mc_bool, mc_np1_np2 = MC(PD, np2, ien)
+
+                                if mc_bool == True:
+
+                                    print(f"MC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+
+                                    np1 = mc_np1_np2[0]
+                                    np2 = mc_np1_np2[1]
+
+                            else:
+                                print(f"MC returned FALSE for:\n np1 = {np1}\nnp2 = {np2}\nien = {ien}\n\nAm i stuck?")
+                                MC()
+
+                        # # checking with recent np1
+                        # print(f"Calling MC with np1 = {np1}, ien = {ien}\n")
+                        # mc_bool, mc_np1_np2 = MC(PD, np1, ien)
+
+
+                        # #@# 3.1
+                        # #32(s ns46,44), 52, 
+                        # if mc_bool == True:
+
+                        #     print(f"#@# 3.1\nMC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+
+                        #     np1 = mc_np1_np2[0]
+                        #     np2 = mc_np1_np2[1]
+
+                        # #@# 3.2
+                        # elif mc_bool == False:
+                        #     print(f"MC returned False for np1 = {np1} and ien = {ien}\n")
+
+                        #     # checking with recent np2
+                        #     print(f"Calling MC with np2 = {np2}, ien = {ien}\n")
+                        #     mc_bool, mc_np1_np2 = MC(PD, np2, ien)
+
+
+                        #     if mc_bool == True:
+
+                        #         print(f"#@# 3.2\nMC returned True with np1_np2 = {mc_np1_np2}\nNP1 = {mc_np1_np2[0]}\nNP2 = {mc_np1_np2[1]}\n")
+
+                        #         np1 = mc_np1_np2[0]
+                        #         np2 = mc_np1_np2[1]
+
+                        #     elif mc_bool == False:
+                        #         print(f"MC returned False for np2 = {np2} and ien = {ien}\nam i stuck?\n")
+                        #         MC()
+
+                        # else:
+                        #     print(f"MC returned FALSE for:\n np1 = {np1}\nnp2 = {np2}\nien = {ien}\n\nAm i stuck?")
+                        #     MC()
 
 
 
 
                 #@# 4
                 #ai 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120
-                #8(ns6), 12, 16(ns14,12), 18, 24, 30, 48(first prime skip 41), 
+                #8(no s ns6), 12, 16(ns14,12), 18, 24, 30, 48(first prime skip 41), 
+
+                #8(no s ns6), 12, 16(s ns14,12), 18, 24, 30, 42(1 ps 31), 48(2 ps 41), 60, 64(s ns62,60), 66(3, 4 ps 53, 59), 
                 else:
 
+                    print("\n#@# 4\nEntering the final else block for SMALLER OR EQUAL.\n")
+
                     if np1 not in PD:
+                        print(f"NP1 not in PD, adding np1 = {np1}\n")
                         np(int(np1))
 
                     if np2 not in PD:
+                        print(f"NP2 not in PD, adding np2 = {np2}\n")
                         np(int(np2))
 
 
@@ -997,12 +1539,16 @@ while ien < 10000:
                         print(f"Slip found for ien: {ien}\nnp1 = {np1}\nnp2 = {np2}\n  in SMALLER OR EQUAL, #@# 4\n")
                         MC()
 
+                    print(f"\nPD = {PD}")
+
 
 
 
             # why is this?
             elif pairs == True and ns == False:
                 # to break it and see if it enters here
+                print("breakinggggggg")
+                MC()
                 divisible_from_PD(10)
                 print(f"NP1\nexpression:\nien - pair = {ien} - {pair} = {ien - pair}\n")
                 np1 = ien - pair
@@ -1212,6 +1758,29 @@ while ien < 10000:
     continue
 
 
+# twin primes are always used to calculate (2 even numbers MAX) - later a new pair is used.
+
+# 172
+## +1 divisor and check with MC from PD (works with 193)
+## +1 divisor and check with MC from PD
+
+# architecture == try to generate (bigger 2.2 & 2.3) >> check from list of known primes (PD)
+
 
 
 #slips: 33, 95, 185, 391, 1027
+
+
+# new _en's loops
+#18 - 9, 4.5            (o _en 9 - n _en 9)
+#30 - 15, 7.5           (o _en 15 - n _en 15)
+#36 - 18, 9, 4.5        (o _en 9 - n _en 9) *18
+#42 - 21, 10.5          (o _en 21 - n _en 21)
+#50 - 25, 12.5          (o _en 25 - n _en 25)
+#54 - 27, 13.5          (o _en 27 - n _en 27)
+#60 - 30, 15, 7.5       (o _en 15 - n _en 15) *30
+#66 - 33, 16.5          (o _en 33 - n _en 33)
+#70 - 35, 17.5          (o _en 35 - n _en 35)
+#72 - 36, 18, 9, 4.5    (o _en 9 - n _en 9) *18
+#78 - 39, 19.5          (o _en 39 - n _en 39)
+#

@@ -22,9 +22,6 @@ See:
 - [COMPUTATIONAL_RESULT_PACKAGE.md](./COMPUTATIONAL_RESULT_PACKAGE.md)
 - [PUBLISHABLE_RELEASE_PACKET.md](./PUBLISHABLE_RELEASE_PACKET.md)
 
-In here:
-- https://github.com/xxABJ/My-Code/tree/main/Python/Projects/Goldbach%20conjecture/fixing/refractor_latest_051226_141226
-
 I’d appreciate feedback, especially on:
 1) theorem-gap framing,  
 2) reproducibility/report quality,  
